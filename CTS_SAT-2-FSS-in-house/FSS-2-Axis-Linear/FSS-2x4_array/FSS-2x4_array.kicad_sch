@@ -1905,7 +1905,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "VEMD2074:VEMD2704"
+		(symbol "Sun-Sensor:VEMD5060X01"
 			(pin_names
 				(offset 0.254)
 			)
@@ -1914,8 +1914,8 @@
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "LED"
-				(at 17.78 10.16 0)
+			(property "Reference" "U"
+				(at 25.4 10.16 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -1924,8 +1924,8 @@
 					)
 				)
 			)
-			(property "Value" "VEMD2704"
-				(at 17.78 7.62 0)
+			(property "Value" "VEMD5060X01"
+				(at 25.4 7.62 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -1934,7 +1934,7 @@
 					)
 				)
 			)
-			(property "Footprint" "VEMD2704_VIS"
+			(property "Footprint" "SMD_VEMD5-5X4_VIS"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1946,7 +1946,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://www.vishay.com/doc?80304"
+			(property "Datasheet" "https://www.vishay.com/doc?84278"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1979,7 +1979,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "VEMD2704"
+			(property "ki_keywords" "VEMD5060X01"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1990,7 +1990,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "VEMD2704_VIS VEMD2704_VIS-M VEMD2704_VIS-L"
+			(property "ki_fp_filters" "SMD_VEMD5-5X4_VIS SMD_VEMD5-5X4_VIS-M SMD_VEMD5-5X4_VIS-L"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2001,10 +2001,10 @@
 					)
 				)
 			)
-			(symbol "VEMD2704_0_1"
+			(symbol "VEMD5060X01_0_1"
 				(polyline
 					(pts
-						(xy 7.62 5.08) (xy 7.62 -5.08)
+						(xy 7.62 5.08) (xy 7.62 -10.16)
 					)
 					(stroke
 						(width 0.127)
@@ -2016,7 +2016,7 @@
 				)
 				(polyline
 					(pts
-						(xy 7.62 0) (xy 27.94 0)
+						(xy 7.62 -10.16) (xy 43.18 -10.16)
 					)
 					(stroke
 						(width 0.127)
@@ -2028,7 +2028,7 @@
 				)
 				(polyline
 					(pts
-						(xy 7.62 -5.08) (xy 27.94 -5.08)
+						(xy 43.18 5.08) (xy 7.62 5.08)
 					)
 					(stroke
 						(width 0.127)
@@ -2040,151 +2040,7 @@
 				)
 				(polyline
 					(pts
-						(xy 15.24 2.54) (xy 15.24 -2.54)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 15.24 0) (xy 20.32 2.54)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 15.24 0) (xy 20.32 2.54) (xy 20.32 -2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy 15.875 1.905) (xy 16.51 1.905)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 16.51 2.54) (xy 16.51 1.905)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 16.51 1.905) (xy 14.605 3.81)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 17.145 2.54) (xy 17.78 2.54)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 17.78 3.175) (xy 17.78 2.54)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 17.78 2.54) (xy 15.875 4.445)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 20.32 2.54) (xy 20.32 -2.54)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 20.32 -2.54) (xy 15.24 0)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 27.94 5.08) (xy 7.62 5.08)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 27.94 -5.08) (xy 27.94 5.08)
+						(xy 43.18 -10.16) (xy 43.18 5.08)
 					)
 					(stroke
 						(width 0.127)
@@ -2197,7 +2053,7 @@
 				(pin unspecified line
 					(at 0 0 0)
 					(length 7.62)
-					(name "CATHODE"
+					(name "ANODE"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2213,9 +2069,9 @@
 					)
 				)
 				(pin unspecified line
-					(at 35.56 0 180)
+					(at 0 -2.54 0)
 					(length 7.62)
-					(name "ANODE"
+					(name "NC"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2223,6 +2079,60 @@
 						)
 					)
 					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 50.8 -5.08 180)
+					(length 7.62)
+					(name "CATHODE"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 50.8 -2.54 180)
+					(length 7.62)
+					(name "CATHODE"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 50.8 0 180)
+					(length 7.62)
+					(name "CATHODE"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2410,8 +2320,8 @@
 		(uuid "a8156e38-059a-4144-946c-9276d3a04404")
 	)
 	(rectangle
-		(start 41.91 180.34)
-		(end 195.58 317.5)
+		(start 24.13 186.69)
+		(end 229.87 375.92)
 		(stroke
 			(width 0)
 			(type default)
@@ -2433,7 +2343,7 @@
 	)
 	(text "RC filter"
 		(exclude_from_sim no)
-		(at 139.954 278.892 0)
+		(at 123.444 337.312 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2463,7 +2373,7 @@
 	)
 	(text "Photodiode Array"
 		(exclude_from_sim no)
-		(at 54.864 185.674 0)
+		(at 38.354 244.094 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2508,6 +2418,12 @@
 		(uuid "038060a7-2e08-4069-b144-3c7b3e229a10")
 	)
 	(junction
+		(at 149.86 266.7)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "038b7909-525b-4711-9ab8-bf552b141149")
+	)
+	(junction
 		(at 142.24 83.82)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2520,28 +2436,28 @@
 		(uuid "0c829e2a-625a-4393-bcd0-c9360bf534d4")
 	)
 	(junction
-		(at 133.35 256.54)
+		(at 52.07 300.99)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "0dc67ee2-b2e8-4d58-845c-5345223f8ab4")
+		(uuid "0eea8129-1455-41fa-b545-483ff4affacf")
 	)
 	(junction
-		(at 133.35 245.11)
+		(at 52.07 298.45)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "11f38874-67b6-4b4a-ae82-29717ee09732")
+		(uuid "1249b835-4c05-47df-ade6-2f017407f2f9")
+	)
+	(junction
+		(at 52.07 236.22)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "15642ff3-0c1d-41e1-a3f4-6f8d433702e8")
 	)
 	(junction
 		(at 314.96 196.85)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "16788006-bacb-4157-8e6a-6caf7a34418d")
-	)
-	(junction
-		(at 68.58 247.65)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "19bc57a5-3f03-46a5-8d3e-40077423e327")
 	)
 	(junction
 		(at 307.34 123.19)
@@ -2562,10 +2478,16 @@
 		(uuid "1fcc3bc1-268f-4b26-a949-2d8407c7417b")
 	)
 	(junction
-		(at 129.54 284.48)
+		(at 113.03 342.9)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "21c567f8-a22e-4bed-b918-6a8db077d2f7")
+	)
+	(junction
+		(at 52.07 267.97)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2294545e-ab60-447c-9ea8-47127729a140")
 	)
 	(junction
 		(at 133.35 104.14)
@@ -2610,6 +2532,12 @@
 		(uuid "2b963f7d-f2b1-49f4-97a9-cd38a1149c67")
 	)
 	(junction
+		(at 52.07 241.3)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2bb1cf7d-6a40-4f6c-a84f-ef711b9d5233")
+	)
+	(junction
 		(at 387.35 152.4)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2640,6 +2568,12 @@
 		(uuid "425792be-6184-450b-b295-39287480e088")
 	)
 	(junction
+		(at 149.86 242.57)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "44afe363-ec84-4a2b-8348-1937b395fe69")
+	)
+	(junction
 		(at 373.38 102.87)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2652,16 +2586,22 @@
 		(uuid "4b6f6a4f-9016-4990-b87c-61675b311d27")
 	)
 	(junction
-		(at 68.58 256.54)
+		(at 52.07 314.96)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "4ccbe293-039e-4dd6-b573-e9e3ebe4e1d6")
 	)
 	(junction
-		(at 68.58 210.82)
+		(at 149.86 302.26)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "511b51ec-23b6-4485-8a5a-db3c183aa32f")
+		(uuid "53492f47-d90e-4f6b-a52e-2f030ba55d7a")
+	)
+	(junction
+		(at 52.07 214.63)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "54aec528-7b1b-4f50-9dc0-b82b1ca1c58f")
 	)
 	(junction
 		(at 307.34 102.87)
@@ -2682,16 +2622,16 @@
 		(uuid "5c9387db-6bed-48ac-bcc6-dcb5a8a6851c")
 	)
 	(junction
-		(at 133.35 231.14)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "5e7319da-4078-4b9c-b5a6-73fdb6577fff")
-	)
-	(junction
 		(at 93.98 125.73)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "61a9be09-9210-4b10-a9d6-0eecdb06f361")
+	)
+	(junction
+		(at 52.07 212.09)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "666bce5a-1543-490b-bfbb-f677486b9db7")
 	)
 	(junction
 		(at 304.8 229.87)
@@ -2712,10 +2652,10 @@
 		(uuid "6e544100-207c-485e-86fd-26b6fbf1ddf2")
 	)
 	(junction
-		(at 133.35 213.36)
+		(at 52.07 295.91)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "6e96d367-1a86-4468-81c1-6f877b6ab1a5")
+		(uuid "70d570b6-c07c-4fd8-a9f8-0558416a0932")
 	)
 	(junction
 		(at 321.31 229.87)
@@ -2728,6 +2668,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "73f3a116-5e7e-4ea9-9058-c9f0d355782b")
+	)
+	(junction
+		(at 149.86 271.78)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "73fc068a-5906-4dee-ae04-d96679fe3f6a")
 	)
 	(junction
 		(at 109.22 113.03)
@@ -2772,16 +2718,28 @@
 		(uuid "845b1891-17b0-4f7f-b82b-a5cd186ea59e")
 	)
 	(junction
-		(at 110.49 276.86)
+		(at 93.98 335.28)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8800ec55-c65c-440d-8332-164e8f86461e")
+	)
+	(junction
+		(at 149.86 314.96)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8bb79ffb-3eb5-49b8-9e87-e2c85c0f677d")
 	)
 	(junction
 		(at 85.09 93.98)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8ceeb546-5039-43b2-a3b2-d94c32ab3309")
+	)
+	(junction
+		(at 149.86 299.72)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8fbf4e12-a0b3-449d-9476-c0307773a671")
 	)
 	(junction
 		(at 119.38 80.01)
@@ -2814,7 +2772,7 @@
 		(uuid "9ca7db52-3187-4b33-8e11-1c6c5d139794")
 	)
 	(junction
-		(at 110.49 284.48)
+		(at 93.98 342.9)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "9eb3a41a-f694-4c85-bf22-73029d7c0125")
@@ -2832,6 +2790,12 @@
 		(uuid "a9b714c6-3378-4d2b-977f-997f0e37f79e")
 	)
 	(junction
+		(at 149.86 269.24)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "aa0f5eb5-2eeb-44b0-84d3-22df959d2d7a")
+	)
+	(junction
 		(at 161.29 104.14)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2844,13 +2808,19 @@
 		(uuid "ac13b514-c582-4dd8-acb7-c23f1fa8dcdf")
 	)
 	(junction
+		(at 52.07 238.76)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b4c86419-5fe6-4595-b887-6bdd9d6241c6")
+	)
+	(junction
 		(at 93.98 116.84)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b69df98c-0786-4ee4-9efb-fa930a900292")
 	)
 	(junction
-		(at 110.49 256.54)
+		(at 93.98 314.96)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b97f158d-61ea-4226-bbbf-d9319b26a478")
@@ -2868,10 +2838,28 @@
 		(uuid "c89c92a6-76e3-4c9c-8f0d-d067364c3e87")
 	)
 	(junction
+		(at 149.86 297.18)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c8a4e29f-c158-4d0c-b47a-7a71713227db")
+	)
+	(junction
 		(at 387.35 133.35)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c8e14bdf-31e7-4c79-917e-0abb2f121c6b")
+	)
+	(junction
+		(at 52.07 270.51)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c9fd8d59-f86b-4838-9161-1fd850c8df99")
+	)
+	(junction
+		(at 149.86 237.49)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "cd8c9289-064e-48fe-8c69-417177972c8d")
 	)
 	(junction
 		(at 109.22 104.14)
@@ -2898,22 +2886,28 @@
 		(uuid "d7576ba6-b1eb-4486-958f-419fcb9f55ce")
 	)
 	(junction
+		(at 149.86 240.03)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e0b05e08-57b7-4d2b-a132-be677ec2e4d8")
+	)
+	(junction
 		(at 387.35 125.73)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e303fc6a-3b71-4852-9001-c45054baa59c")
 	)
 	(junction
+		(at 149.86 214.63)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e56ebc09-db39-4172-8ebb-44134d15ab90")
+	)
+	(junction
 		(at 321.31 250.19)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e7533fcc-f201-4c44-9051-6f8a1bdbe2d0")
-	)
-	(junction
-		(at 68.58 228.6)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "eacc7df7-7226-4513-a561-f48cda04236e")
 	)
 	(junction
 		(at 398.78 229.87)
@@ -2928,10 +2922,54 @@
 		(uuid "f4031111-c42a-404e-8a7c-fa9ea0393631")
 	)
 	(junction
+		(at 149.86 212.09)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f7ff8a93-ce33-48ae-a2f6-61cf018759af")
+	)
+	(junction
 		(at 160.02 97.79)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "facc1386-9bfa-4885-bd1a-8ace854e45ff")
+	)
+	(junction
+		(at 52.07 265.43)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fd8cf667-3be0-43cc-aed5-16115430626a")
+	)
+	(no_connect
+		(at 200.66 269.24)
+		(uuid "1b3ac467-ab07-4f2a-a38c-d24871383712")
+	)
+	(no_connect
+		(at 102.87 267.97)
+		(uuid "583f5096-5f74-48b3-9136-e5d6717a2b35")
+	)
+	(no_connect
+		(at 200.66 240.03)
+		(uuid "6478698b-eabc-4c7c-b3aa-6467b384f9e8")
+	)
+	(no_connect
+		(at 102.87 238.76)
+		(uuid "7a804c83-e897-4344-8dcb-b17a45024ed5")
+	)
+	(no_connect
+		(at 200.66 212.09)
+		(uuid "9ecd210c-a3ba-4ea1-8b3b-8465cdd8977c")
+	)
+	(no_connect
+		(at 102.87 212.09)
+		(uuid "a76972fa-9345-4ff9-8386-9be96551e924")
+	)
+	(no_connect
+		(at 102.87 298.45)
+		(uuid "ba87277b-ca67-4471-b1d2-18befd582436")
+	)
+	(no_connect
+		(at 200.66 299.72)
+		(uuid "d96e77ae-01b1-4eec-b998-60eae2b0b45d")
 	)
 	(wire
 		(pts
@@ -2942,6 +2980,16 @@
 			(type default)
 		)
 		(uuid "00877ceb-75d4-4615-bcb2-cf9feb33e382")
+	)
+	(wire
+		(pts
+			(xy 149.86 240.03) (xy 149.86 242.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "00a858eb-fd74-4877-963e-9d913b9094c1")
 	)
 	(wire
 		(pts
@@ -3002,6 +3050,16 @@
 			(type default)
 		)
 		(uuid "08bc9c4c-d598-4cc4-a049-4b094e488cc8")
+	)
+	(wire
+		(pts
+			(xy 52.07 238.76) (xy 52.07 241.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "08f108ba-8ce9-40e7-9fa2-7f12502bbe81")
 	)
 	(wire
 		(pts
@@ -3075,16 +3133,6 @@
 	)
 	(wire
 		(pts
-			(xy 68.58 247.65) (xy 68.58 256.54)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0c527b2d-e26d-4629-97ca-7a1b0d10f33e")
-	)
-	(wire
-		(pts
 			(xy 364.49 132.08) (xy 387.35 132.08)
 		)
 		(stroke
@@ -3132,6 +3180,16 @@
 			(type default)
 		)
 		(uuid "111926ac-87a2-4726-bcf2-cb7d6bbb0df7")
+	)
+	(wire
+		(pts
+			(xy 52.07 270.51) (xy 52.07 295.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "11436a1e-8126-409c-b3c9-baf9cc17ad40")
 	)
 	(wire
 		(pts
@@ -3185,13 +3243,13 @@
 	)
 	(wire
 		(pts
-			(xy 133.35 195.58) (xy 133.35 213.36)
+			(xy 52.07 212.09) (xy 52.07 214.63)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "16031303-d837-408b-b381-1e5678d07606")
+		(uuid "175810cc-68eb-4406-9744-db733cf2cac8")
 	)
 	(wire
 		(pts
@@ -3215,7 +3273,7 @@
 	)
 	(wire
 		(pts
-			(xy 110.49 256.54) (xy 110.49 284.48)
+			(xy 93.98 314.96) (xy 93.98 342.9)
 		)
 		(stroke
 			(width 0)
@@ -3225,7 +3283,7 @@
 	)
 	(wire
 		(pts
-			(xy 110.49 293.37) (xy 110.49 299.72)
+			(xy 93.98 351.79) (xy 93.98 358.14)
 		)
 		(stroke
 			(width 0)
@@ -3262,6 +3320,16 @@
 			(type default)
 		)
 		(uuid "1ada7f90-1f7f-44d4-915a-170556ab0062")
+	)
+	(wire
+		(pts
+			(xy 149.86 237.49) (xy 149.86 240.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1dba6b57-ab76-440d-9787-7e9d8c4bd866")
 	)
 	(wire
 		(pts
@@ -3355,6 +3423,16 @@
 	)
 	(wire
 		(pts
+			(xy 149.86 302.26) (xy 149.86 314.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2747ae2c-9e52-4424-ab74-af8d53971699")
+	)
+	(wire
+		(pts
 			(xy 93.98 137.16) (xy 88.9 137.16)
 		)
 		(stroke
@@ -3442,16 +3520,6 @@
 			(type default)
 		)
 		(uuid "2bbf2685-bef3-4e73-a340-5c3cc16d4f4d")
-	)
-	(wire
-		(pts
-			(xy 133.35 245.11) (xy 133.35 256.54)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2bef2a70-f303-40df-a3f1-821ea60f5c30")
 	)
 	(wire
 		(pts
@@ -3605,7 +3673,7 @@
 	)
 	(wire
 		(pts
-			(xy 110.49 256.54) (xy 68.58 256.54)
+			(xy 93.98 314.96) (xy 52.07 314.96)
 		)
 		(stroke
 			(width 0)
@@ -3622,6 +3690,16 @@
 			(type default)
 		)
 		(uuid "3cf64e9f-dda6-4085-95c5-9f5db9dc029d")
+	)
+	(wire
+		(pts
+			(xy 52.07 300.99) (xy 52.07 314.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3d7dfb89-6f82-45c5-99d2-3e507ff4a68a")
 	)
 	(wire
 		(pts
@@ -3715,7 +3793,7 @@
 	)
 	(wire
 		(pts
-			(xy 129.54 276.86) (xy 124.46 276.86)
+			(xy 113.03 335.28) (xy 107.95 335.28)
 		)
 		(stroke
 			(width 0)
@@ -3835,7 +3913,7 @@
 	)
 	(wire
 		(pts
-			(xy 110.49 284.48) (xy 110.49 285.75)
+			(xy 93.98 342.9) (xy 93.98 344.17)
 		)
 		(stroke
 			(width 0)
@@ -3885,6 +3963,16 @@
 	)
 	(wire
 		(pts
+			(xy 149.86 242.57) (xy 149.86 266.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5a4caa3b-1726-46bd-b611-b353c3ec1b9d")
+	)
+	(wire
+		(pts
 			(xy 364.49 133.35) (xy 373.38 133.35)
 		)
 		(stroke
@@ -3905,7 +3993,7 @@
 	)
 	(wire
 		(pts
-			(xy 110.49 256.54) (xy 133.35 256.54)
+			(xy 93.98 314.96) (xy 149.86 314.96)
 		)
 		(stroke
 			(width 0)
@@ -3975,7 +4063,7 @@
 	)
 	(wire
 		(pts
-			(xy 110.49 284.48) (xy 116.84 284.48)
+			(xy 93.98 342.9) (xy 100.33 342.9)
 		)
 		(stroke
 			(width 0)
@@ -4065,6 +4153,16 @@
 	)
 	(wire
 		(pts
+			(xy 149.86 214.63) (xy 149.86 237.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6b86a760-b9c5-4c2a-9578-f822ef3c7060")
+	)
+	(wire
+		(pts
 			(xy 327.66 250.19) (xy 327.66 256.54)
 		)
 		(stroke
@@ -4085,13 +4183,13 @@
 	)
 	(wire
 		(pts
-			(xy 133.35 256.54) (xy 138.43 256.54)
+			(xy 149.86 212.09) (xy 149.86 214.63)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "6fd04579-e810-4a3e-98e4-7cdd7e45fda0")
+		(uuid "6f2ae536-6c62-4771-9734-28af8a2b023a")
 	)
 	(wire
 		(pts
@@ -4125,6 +4223,16 @@
 	)
 	(wire
 		(pts
+			(xy 149.86 271.78) (xy 149.86 297.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "72568660-af7d-45c0-97eb-ba5ba10c2a76")
+	)
+	(wire
+		(pts
 			(xy 387.35 125.73) (xy 403.86 125.73)
 		)
 		(stroke
@@ -4142,16 +4250,6 @@
 			(type default)
 		)
 		(uuid "73e66b56-9d66-4eae-9dfd-1bf86ebcf2f6")
-	)
-	(wire
-		(pts
-			(xy 68.58 228.6) (xy 68.58 247.65)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "742fbca3-b947-412c-a79c-c7a508e6c712")
 	)
 	(wire
 		(pts
@@ -4192,6 +4290,16 @@
 			(type default)
 		)
 		(uuid "76d6f574-abfc-4a14-b156-162655697618")
+	)
+	(wire
+		(pts
+			(xy 52.07 265.43) (xy 52.07 267.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7763fbaf-dfd9-4d08-a4ab-5a19e100f4dd")
 	)
 	(wire
 		(pts
@@ -4272,16 +4380,6 @@
 			(type default)
 		)
 		(uuid "81763585-bd16-4c14-970b-f29309f9b03a")
-	)
-	(wire
-		(pts
-			(xy 133.35 231.14) (xy 133.35 245.11)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "833ffd52-9de6-4565-ac21-8a0193ef946b")
 	)
 	(wire
 		(pts
@@ -4415,16 +4513,6 @@
 	)
 	(wire
 		(pts
-			(xy 68.58 194.31) (xy 68.58 210.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8fd1c69c-9dab-436d-98f1-44908d229f94")
-	)
-	(wire
-		(pts
 			(xy 295.91 119.38) (xy 295.91 123.19)
 		)
 		(stroke
@@ -4465,7 +4553,7 @@
 	)
 	(wire
 		(pts
-			(xy 68.58 256.54) (xy 58.42 256.54)
+			(xy 52.07 314.96) (xy 41.91 314.96)
 		)
 		(stroke
 			(width 0)
@@ -4525,6 +4613,16 @@
 	)
 	(wire
 		(pts
+			(xy 149.86 314.96) (xy 154.94 314.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "99df869b-18b9-4bb8-8208-8cd70f55735e")
+	)
+	(wire
+		(pts
 			(xy 303.53 196.85) (xy 303.53 208.28)
 		)
 		(stroke
@@ -4545,7 +4643,7 @@
 	)
 	(wire
 		(pts
-			(xy 110.49 276.86) (xy 116.84 276.86)
+			(xy 93.98 335.28) (xy 100.33 335.28)
 		)
 		(stroke
 			(width 0)
@@ -4605,6 +4703,16 @@
 	)
 	(wire
 		(pts
+			(xy 149.86 266.7) (xy 149.86 269.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9fbf439c-42e9-4f55-85fd-130dbf7fa61c")
+	)
+	(wire
+		(pts
 			(xy 307.34 120.65) (xy 307.34 123.19)
 		)
 		(stroke
@@ -4625,7 +4733,7 @@
 	)
 	(wire
 		(pts
-			(xy 124.46 284.48) (xy 129.54 284.48)
+			(xy 107.95 342.9) (xy 113.03 342.9)
 		)
 		(stroke
 			(width 0)
@@ -4645,7 +4753,7 @@
 	)
 	(wire
 		(pts
-			(xy 129.54 284.48) (xy 129.54 276.86)
+			(xy 113.03 342.9) (xy 113.03 335.28)
 		)
 		(stroke
 			(width 0)
@@ -4702,6 +4810,16 @@
 			(type default)
 		)
 		(uuid "a6abc0e8-27f6-4405-b275-0fdeeff8085b")
+	)
+	(wire
+		(pts
+			(xy 52.07 214.63) (xy 52.07 236.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a6b66157-0d74-4ea1-ad85-c30ed00dbcac")
 	)
 	(wire
 		(pts
@@ -4825,6 +4943,16 @@
 	)
 	(wire
 		(pts
+			(xy 149.86 297.18) (xy 149.86 302.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b64e6c2f-eb48-44b0-8e6f-fb935a040b15")
+	)
+	(wire
+		(pts
 			(xy 104.14 80.01) (xy 104.14 90.17)
 		)
 		(stroke
@@ -4842,6 +4970,16 @@
 			(type default)
 		)
 		(uuid "b9c7f406-a110-4528-91b7-628b4fac39fd")
+	)
+	(wire
+		(pts
+			(xy 52.07 236.22) (xy 52.07 238.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bb129100-94ef-446b-9fe5-ff851cfcad5b")
 	)
 	(wire
 		(pts
@@ -4875,6 +5013,16 @@
 	)
 	(wire
 		(pts
+			(xy 52.07 209.55) (xy 52.07 212.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "be5a092c-8f59-4b18-8c56-96d499aa6ff5")
+	)
+	(wire
+		(pts
 			(xy 135.89 83.82) (xy 135.89 93.98)
 		)
 		(stroke
@@ -4902,16 +5050,6 @@
 			(type default)
 		)
 		(uuid "c19a9105-d041-47ab-895f-2bd9eeae91dd")
-	)
-	(wire
-		(pts
-			(xy 133.35 213.36) (xy 133.35 231.14)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c310e8d7-a7f8-43f0-a0fd-f64304251018")
 	)
 	(wire
 		(pts
@@ -5075,16 +5213,6 @@
 	)
 	(wire
 		(pts
-			(xy 68.58 210.82) (xy 68.58 228.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cf5c8392-1ad4-4a7d-95bc-b33454b7ac8a")
-	)
-	(wire
-		(pts
 			(xy 151.13 69.85) (xy 151.13 83.82)
 		)
 		(stroke
@@ -5175,6 +5303,16 @@
 	)
 	(wire
 		(pts
+			(xy 52.07 295.91) (xy 52.07 298.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d491530c-be65-41ca-a0ae-b0d0bba673bc")
+	)
+	(wire
+		(pts
 			(xy 373.38 151.13) (xy 373.38 152.4)
 		)
 		(stroke
@@ -5215,6 +5353,16 @@
 	)
 	(wire
 		(pts
+			(xy 52.07 241.3) (xy 52.07 265.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "df276ee8-c313-401a-835e-46c040604bd3")
+	)
+	(wire
+		(pts
 			(xy 373.38 198.12) (xy 382.27 198.12)
 		)
 		(stroke
@@ -5232,6 +5380,26 @@
 			(type default)
 		)
 		(uuid "e00616f4-3185-4ce6-9bc8-7bc7f1817c37")
+	)
+	(wire
+		(pts
+			(xy 52.07 298.45) (xy 52.07 300.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e33a6dad-af4b-4780-8fce-6d57c27d1bb8")
+	)
+	(wire
+		(pts
+			(xy 149.86 269.24) (xy 149.86 271.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e3680b94-1c1a-44e5-ac47-957c77a0556b")
 	)
 	(wire
 		(pts
@@ -5325,7 +5493,7 @@
 	)
 	(wire
 		(pts
-			(xy 129.54 284.48) (xy 129.54 288.29)
+			(xy 113.03 342.9) (xy 113.03 346.71)
 		)
 		(stroke
 			(width 0)
@@ -5402,6 +5570,16 @@
 			(type default)
 		)
 		(uuid "f40a5f71-d715-49ed-a534-dfb0dde04b58")
+	)
+	(wire
+		(pts
+			(xy 149.86 209.55) (xy 149.86 212.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f5085674-674c-419e-a96d-c4e685fb3a0b")
 	)
 	(wire
 		(pts
@@ -5495,6 +5673,16 @@
 	)
 	(wire
 		(pts
+			(xy 52.07 267.97) (xy 52.07 270.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fde67d4c-de06-4782-8774-03b03d0c9891")
+	)
+	(wire
+		(pts
 			(xy 93.98 116.84) (xy 93.98 125.73)
 		)
 		(stroke
@@ -5504,7 +5692,7 @@
 		(uuid "fe2ca353-04ac-4263-af92-e5624c9c62be")
 	)
 	(label "3V3_Y"
-		(at 58.42 256.54 180)
+		(at 41.91 314.96 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5584,7 +5772,7 @@
 		(uuid "23f14249-ddeb-4926-b403-3d920c7ec17e")
 	)
 	(label "ARRAY_SIGNAL_2"
-		(at 104.14 210.82 0)
+		(at 102.87 241.3 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5614,7 +5802,7 @@
 		(uuid "27bfa909-9992-49a3-847e-f80ad03d4f2d")
 	)
 	(label "3V3_SUPPLY_1"
-		(at 110.49 299.72 0)
+		(at 93.98 358.14 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5654,7 +5842,7 @@
 		(uuid "391614f2-a122-40da-b561-91d04a4faa06")
 	)
 	(label "ARRAY_SIGNAL_1"
-		(at 104.14 194.31 0)
+		(at 102.87 214.63 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5684,7 +5872,7 @@
 		(uuid "42543105-7d6a-4d83-a341-fcbac955ce35")
 	)
 	(label "3V3_X"
-		(at 138.43 256.54 0)
+		(at 154.94 314.96 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5764,7 +5952,7 @@
 		(uuid "9504d962-6cc9-4d28-bfe8-e7a10e3b0a68")
 	)
 	(label "ARRAY_SIGNAL_3"
-		(at 104.14 228.6 0)
+		(at 102.87 270.51 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5794,7 +5982,7 @@
 		(uuid "9e16eef1-ed4f-477e-9d94-4d4c7de5df99")
 	)
 	(label "ARRAY_SIGNAL_8"
-		(at 168.91 245.11 0)
+		(at 200.66 302.26 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5844,7 +6032,7 @@
 		(uuid "a4ea2183-5d0a-44de-8d82-dcd8e1826271")
 	)
 	(label "ARRAY_SIGNAL_7"
-		(at 168.91 231.14 0)
+		(at 200.66 271.78 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5874,7 +6062,7 @@
 		(uuid "b3896a31-196d-41ca-b419-0ba8da8fdd55")
 	)
 	(label "ARRAY_SIGNAL_4"
-		(at 104.14 247.65 0)
+		(at 102.87 300.99 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5944,7 +6132,7 @@
 		(uuid "cd147f88-e30d-41e6-b29d-ad07309c8a62")
 	)
 	(label "ARRAY_SIGNAL_5"
-		(at 168.91 195.58 0)
+		(at 200.66 214.63 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5964,7 +6152,7 @@
 		(uuid "d55c1541-06ce-4869-8fc9-a06c07a4905f")
 	)
 	(label "ARRAY_SIGNAL_6"
-		(at 168.91 213.36 0)
+		(at 200.66 242.57 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6277,7 +6465,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "33 nF"
+		(property "Value" "10 nF"
 			(at 383.54 118.1099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6441,7 +6629,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "33 nF"
+		(property "Value" "10 nF"
 			(at 389.89 214.6299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6501,6 +6689,97 @@
 		)
 	)
 	(symbol
+		(lib_id "Sun-Sensor:VEMD5060X01")
+		(at 200.66 214.63 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0f40edaf-3720-4c27-ad45-a6a2d02bf146")
+		(property "Reference" "U11"
+			(at 175.26 199.39 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Value" "VEMD5060X01"
+			(at 175.26 201.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Footprint" "SMD_VEMD5-5X4_VIS"
+			(at 200.66 214.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.vishay.com/doc?84278"
+			(at 200.66 214.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 200.66 214.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "5"
+			(uuid "ac58eae2-4d94-4fed-8ca0-124722c1050b")
+		)
+		(pin "3"
+			(uuid "7e139530-992b-4bf2-991e-d74ae4ef89c8")
+		)
+		(pin "1"
+			(uuid "8e07f0ac-8e81-4288-ae80-598e88a64276")
+		)
+		(pin "2"
+			(uuid "cda7efba-9f11-4d36-ace8-d584e088c933")
+		)
+		(pin "4"
+			(uuid "2076056b-0f4c-4748-aa7e-e63a1673674c")
+		)
+		(instances
+			(project "FSS-2x4_array"
+				(path "/bdf6b099-fed4-4424-bc3b-730e53e995d9"
+					(reference "U11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 398.78 236.22 0)
 		(unit 1)
@@ -6523,7 +6802,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "33 nF"
+		(property "Value" "10 nF"
 			(at 394.97 234.9501 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6577,6 +6856,188 @@
 			(project "FSS-2x4_array"
 				(path "/bdf6b099-fed4-4424-bc3b-730e53e995d9"
 					(reference "C12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Sun-Sensor:VEMD5060X01")
+		(at 102.87 241.3 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "12e3438a-7d57-4210-9d3c-6cae7a1b6020")
+		(property "Reference" "U6"
+			(at 77.47 226.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Value" "VEMD5060X01"
+			(at 77.47 228.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Footprint" "SMD_VEMD5-5X4_VIS"
+			(at 102.87 241.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.vishay.com/doc?84278"
+			(at 102.87 241.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 102.87 241.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "5"
+			(uuid "ac58eae2-4d94-4fed-8ca0-124722c1050c")
+		)
+		(pin "3"
+			(uuid "7e139530-992b-4bf2-991e-d74ae4ef89c9")
+		)
+		(pin "1"
+			(uuid "8e07f0ac-8e81-4288-ae80-598e88a64277")
+		)
+		(pin "2"
+			(uuid "cda7efba-9f11-4d36-ace8-d584e088c934")
+		)
+		(pin "4"
+			(uuid "2076056b-0f4c-4748-aa7e-e63a1673674d")
+		)
+		(instances
+			(project "FSS-2x4_array"
+				(path "/bdf6b099-fed4-4424-bc3b-730e53e995d9"
+					(reference "U6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Sun-Sensor:VEMD5060X01")
+		(at 102.87 214.63 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "14b81c72-4adb-4ae8-8253-000259b0c4c7")
+		(property "Reference" "U7"
+			(at 77.47 199.39 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Value" "VEMD5060X01"
+			(at 77.47 201.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Footprint" "SMD_VEMD5-5X4_VIS"
+			(at 102.87 214.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.vishay.com/doc?84278"
+			(at 102.87 214.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 102.87 214.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "5"
+			(uuid "ac58eae2-4d94-4fed-8ca0-124722c1050d")
+		)
+		(pin "3"
+			(uuid "7e139530-992b-4bf2-991e-d74ae4ef89ca")
+		)
+		(pin "1"
+			(uuid "8e07f0ac-8e81-4288-ae80-598e88a64278")
+		)
+		(pin "2"
+			(uuid "cda7efba-9f11-4d36-ace8-d584e088c935")
+		)
+		(pin "4"
+			(uuid "2076056b-0f4c-4748-aa7e-e63a1673674e")
+		)
+		(instances
+			(project "FSS-2x4_array"
+				(path "/bdf6b099-fed4-4424-bc3b-730e53e995d9"
+					(reference "U7")
 					(unit 1)
 				)
 			)
@@ -6656,88 +7117,6 @@
 			(project "FSS-2x4_array"
 				(path "/bdf6b099-fed4-4424-bc3b-730e53e995d9"
 					(reference "R21")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "VEMD2074:VEMD2704")
-		(at 133.35 245.11 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "1bb5724f-ad60-446a-96d9-a149b7d1364e")
-		(property "Reference" "LED8"
-			(at 151.13 234.95 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Value" "VEMD2704"
-			(at 151.13 237.49 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Footprint" "VEMD2704_VIS"
-			(at 133.35 245.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.vishay.com/doc?80304"
-			(at 133.35 245.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 133.35 245.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "8f86fc27-c065-4c61-8ec2-86da5d61d44f")
-		)
-		(pin "2"
-			(uuid "973a8805-efe1-4edb-8133-0ca280f53bd0")
-		)
-		(instances
-			(project "FSS-2x4_array"
-				(path "/bdf6b099-fed4-4424-bc3b-730e53e995d9"
-					(reference "LED8")
 					(unit 1)
 				)
 			)
@@ -6872,7 +7251,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 120.65 276.86 270)
+		(at 104.14 335.28 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6882,7 +7261,7 @@
 		(dnp no)
 		(uuid "25b33d56-8b3f-43a0-8026-2cab16e18ffc")
 		(property "Reference" "C25"
-			(at 120.65 273.558 90)
+			(at 104.14 331.978 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6892,7 +7271,7 @@
 			)
 		)
 		(property "Value" "10 uF"
-			(at 120.65 279.908 90)
+			(at 104.14 338.328 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6902,7 +7281,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
-			(at 116.84 277.8252 0)
+			(at 100.33 336.2452 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6913,7 +7292,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 120.65 276.86 0)
+			(at 104.14 335.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6924,7 +7303,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 120.65 276.86 0)
+			(at 104.14 335.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6972,7 +7351,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "1 kΩ"
+		(property "Value" "330 kΩ"
 			(at 301.752 148.59 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7033,7 +7412,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 120.65 284.48 90)
+		(at 104.14 342.9 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7043,7 +7422,7 @@
 		(dnp no)
 		(uuid "2b7eb331-84e2-4927-9fc7-21c502fc4391")
 		(property "Reference" "C24"
-			(at 121.158 290.068 90)
+			(at 104.648 348.488 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7053,7 +7432,7 @@
 			)
 		)
 		(property "Value" "100 nF"
-			(at 120.65 288.29 90)
+			(at 104.14 346.71 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7063,7 +7442,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
-			(at 124.46 283.5148 0)
+			(at 107.95 341.9348 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7074,7 +7453,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 120.65 284.48 0)
+			(at 104.14 342.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7085,7 +7464,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 120.65 284.48 0)
+			(at 104.14 342.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7452,7 +7831,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "33 nF"
+		(property "Value" "10 nF"
 			(at 308.61 234.9501 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7614,7 +7993,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "1 kΩ"
+		(property "Value" "330 kΩ"
 			(at 375.92 106.6801 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7668,88 +8047,6 @@
 			(project "FSS-2x4_array"
 				(path "/bdf6b099-fed4-4424-bc3b-730e53e995d9"
 					(reference "R4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "VEMD2074:VEMD2704")
-		(at 68.58 194.31 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "46382723-098e-4d43-bca2-d16708b9c2f7")
-		(property "Reference" "LED1"
-			(at 86.36 184.15 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Value" "VEMD2704"
-			(at 86.36 186.69 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Footprint" "VEMD2704_VIS"
-			(at 68.58 194.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.vishay.com/doc?80304"
-			(at 68.58 194.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 68.58 194.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ef019f25-4477-4d32-8041-ca7eaa7eff4c")
-		)
-		(pin "2"
-			(uuid "c71fe965-68f3-4f4b-a793-f4311873b065")
-		)
-		(instances
-			(project "FSS-2x4_array"
-				(path "/bdf6b099-fed4-4424-bc3b-730e53e995d9"
-					(reference "LED1")
 					(unit 1)
 				)
 			)
@@ -7917,8 +8214,8 @@
 		)
 	)
 	(symbol
-		(lib_id "VEMD2074:VEMD2704")
-		(at 133.35 231.14 0)
+		(lib_id "Sun-Sensor:VEMD5060X01")
+		(at 200.66 271.78 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7927,9 +8224,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "6360d87f-f3e9-42cf-bd96-9d2425138877")
-		(property "Reference" "LED7"
-			(at 151.13 220.98 0)
+		(uuid "55d41e77-8e92-4299-b9c4-322a34a3f764")
+		(property "Reference" "U9"
+			(at 175.26 256.54 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7938,8 +8235,8 @@
 				)
 			)
 		)
-		(property "Value" "VEMD2704"
-			(at 151.13 223.52 0)
+		(property "Value" "VEMD5060X01"
+			(at 175.26 259.08 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7948,8 +8245,8 @@
 				)
 			)
 		)
-		(property "Footprint" "VEMD2704_VIS"
-			(at 133.35 231.14 0)
+		(property "Footprint" "SMD_VEMD5-5X4_VIS"
+			(at 200.66 271.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7960,8 +8257,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.vishay.com/doc?80304"
-			(at 133.35 231.14 0)
+		(property "Datasheet" "https://www.vishay.com/doc?84278"
+			(at 200.66 271.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7973,7 +8270,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 133.35 231.14 0)
+			(at 200.66 271.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7983,16 +8280,25 @@
 				)
 			)
 		)
+		(pin "5"
+			(uuid "ac58eae2-4d94-4fed-8ca0-124722c1050e")
+		)
+		(pin "3"
+			(uuid "7e139530-992b-4bf2-991e-d74ae4ef89cb")
+		)
 		(pin "1"
-			(uuid "ef019f25-4477-4d32-8041-ca7eaa7eff4d")
+			(uuid "8e07f0ac-8e81-4288-ae80-598e88a64279")
 		)
 		(pin "2"
-			(uuid "c71fe965-68f3-4f4b-a793-f4311873b066")
+			(uuid "cda7efba-9f11-4d36-ace8-d584e088c936")
+		)
+		(pin "4"
+			(uuid "2076056b-0f4c-4748-aa7e-e63a1673674f")
 		)
 		(instances
 			(project "FSS-2x4_array"
 				(path "/bdf6b099-fed4-4424-bc3b-730e53e995d9"
-					(reference "LED7")
+					(reference "U9")
 					(unit 1)
 				)
 			)
@@ -8021,7 +8327,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "1 kΩ"
+		(property "Value" "330 kΩ"
 			(at 375.92 148.5899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8238,6 +8544,97 @@
 		)
 	)
 	(symbol
+		(lib_id "Sun-Sensor:VEMD5060X01")
+		(at 200.66 242.57 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6a379918-0e8f-4109-86f1-e38288dda9dc")
+		(property "Reference" "U10"
+			(at 175.26 227.33 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Value" "VEMD5060X01"
+			(at 175.26 229.87 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Footprint" "SMD_VEMD5-5X4_VIS"
+			(at 200.66 242.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.vishay.com/doc?84278"
+			(at 200.66 242.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 200.66 242.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "5"
+			(uuid "ac58eae2-4d94-4fed-8ca0-124722c1050f")
+		)
+		(pin "3"
+			(uuid "7e139530-992b-4bf2-991e-d74ae4ef89cc")
+		)
+		(pin "1"
+			(uuid "8e07f0ac-8e81-4288-ae80-598e88a6427a")
+		)
+		(pin "2"
+			(uuid "cda7efba-9f11-4d36-ace8-d584e088c937")
+		)
+		(pin "4"
+			(uuid "2076056b-0f4c-4748-aa7e-e63a16736750")
+		)
+		(instances
+			(project "FSS-2x4_array"
+				(path "/bdf6b099-fed4-4424-bc3b-730e53e995d9"
+					(reference "U10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 379.73 245.11 0)
 		(unit 1)
@@ -8260,7 +8657,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "1 kΩ"
+		(property "Value" "330 kΩ"
 			(at 377.19 243.8401 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8423,7 +8820,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "33 nF"
+		(property "Value" "10 nF"
 			(at 383.54 138.4301 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8559,6 +8956,97 @@
 			(project "FSS-2x4_array"
 				(path "/bdf6b099-fed4-4424-bc3b-730e53e995d9"
 					(reference "C19")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Sun-Sensor:VEMD5060X01")
+		(at 200.66 302.26 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "74ef4d50-6055-4ef3-a9bf-b19ac018dde8")
+		(property "Reference" "U8"
+			(at 175.26 287.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Value" "VEMD5060X01"
+			(at 175.26 289.56 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Footprint" "SMD_VEMD5-5X4_VIS"
+			(at 200.66 302.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.vishay.com/doc?84278"
+			(at 200.66 302.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 200.66 302.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "5"
+			(uuid "ac58eae2-4d94-4fed-8ca0-124722c10510")
+		)
+		(pin "3"
+			(uuid "7e139530-992b-4bf2-991e-d74ae4ef89cd")
+		)
+		(pin "1"
+			(uuid "8e07f0ac-8e81-4288-ae80-598e88a6427b")
+		)
+		(pin "2"
+			(uuid "cda7efba-9f11-4d36-ace8-d584e088c938")
+		)
+		(pin "4"
+			(uuid "2076056b-0f4c-4748-aa7e-e63a16736751")
+		)
+		(instances
+			(project "FSS-2x4_array"
+				(path "/bdf6b099-fed4-4424-bc3b-730e53e995d9"
+					(reference "U8")
 					(unit 1)
 				)
 			)
@@ -8720,88 +9208,6 @@
 			(project "FSS-2x4_array"
 				(path "/bdf6b099-fed4-4424-bc3b-730e53e995d9"
 					(reference "#PWR012")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "VEMD2074:VEMD2704")
-		(at 68.58 210.82 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "8572179e-f0ae-4999-8c15-f9d57c10b474")
-		(property "Reference" "LED2"
-			(at 86.36 200.66 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Value" "VEMD2704"
-			(at 86.36 203.2 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Footprint" "VEMD2704_VIS"
-			(at 68.58 210.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.vishay.com/doc?80304"
-			(at 68.58 210.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 68.58 210.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ef019f25-4477-4d32-8041-ca7eaa7eff4e")
-		)
-		(pin "2"
-			(uuid "c71fe965-68f3-4f4b-a793-f4311873b067")
-		)
-		(instances
-			(project "FSS-2x4_array"
-				(path "/bdf6b099-fed4-4424-bc3b-730e53e995d9"
-					(reference "LED2")
 					(unit 1)
 				)
 			)
@@ -9087,6 +9493,97 @@
 		)
 	)
 	(symbol
+		(lib_id "Sun-Sensor:VEMD5060X01")
+		(at 102.87 300.99 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8f14b4c9-2d8c-4bca-b105-9dcf8f51b16e")
+		(property "Reference" "U4"
+			(at 77.47 285.75 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Value" "VEMD5060X01"
+			(at 77.47 288.29 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Footprint" "SMD_VEMD5-5X4_VIS"
+			(at 102.87 300.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.vishay.com/doc?84278"
+			(at 102.87 300.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 102.87 300.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "5"
+			(uuid "ac58eae2-4d94-4fed-8ca0-124722c10511")
+		)
+		(pin "3"
+			(uuid "7e139530-992b-4bf2-991e-d74ae4ef89ce")
+		)
+		(pin "1"
+			(uuid "8e07f0ac-8e81-4288-ae80-598e88a6427c")
+		)
+		(pin "2"
+			(uuid "cda7efba-9f11-4d36-ace8-d584e088c939")
+		)
+		(pin "4"
+			(uuid "2076056b-0f4c-4748-aa7e-e63a16736752")
+		)
+		(instances
+			(project "FSS-2x4_array"
+				(path "/bdf6b099-fed4-4424-bc3b-730e53e995d9"
+					(reference "U4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 297.18 224.79 270)
 		(unit 1)
@@ -9187,7 +9684,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "33 nF"
+		(property "Value" "10 nF"
 			(at 304.292 209.296 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9426,7 +9923,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "1 kΩ"
+		(property "Value" "330 kΩ"
 			(at 317.5 204.4699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9562,88 +10059,6 @@
 			(project "FSS-2x4_array"
 				(path "/bdf6b099-fed4-4424-bc3b-730e53e995d9"
 					(reference "R12")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "VEMD2074:VEMD2704")
-		(at 133.35 195.58 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "b1b1ceb5-4ac1-4970-b8d9-812455a45051")
-		(property "Reference" "LED5"
-			(at 151.13 185.42 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Value" "VEMD2704"
-			(at 151.13 187.96 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Footprint" "VEMD2704_VIS"
-			(at 133.35 195.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.vishay.com/doc?80304"
-			(at 133.35 195.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 133.35 195.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ef019f25-4477-4d32-8041-ca7eaa7eff4f")
-		)
-		(pin "2"
-			(uuid "c71fe965-68f3-4f4b-a793-f4311873b068")
-		)
-		(instances
-			(project "FSS-2x4_array"
-				(path "/bdf6b099-fed4-4424-bc3b-730e53e995d9"
-					(reference "LED5")
 					(unit 1)
 				)
 			)
@@ -9848,88 +10263,6 @@
 		)
 	)
 	(symbol
-		(lib_id "VEMD2074:VEMD2704")
-		(at 133.35 213.36 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "c0ea17da-fd0c-43a1-ac0a-1162281eb94a")
-		(property "Reference" "LED6"
-			(at 151.13 203.2 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Value" "VEMD2704"
-			(at 151.13 205.74 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Footprint" "VEMD2704_VIS"
-			(at 133.35 213.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.vishay.com/doc?80304"
-			(at 133.35 213.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 133.35 213.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ef019f25-4477-4d32-8041-ca7eaa7eff50")
-		)
-		(pin "2"
-			(uuid "c71fe965-68f3-4f4b-a793-f4311873b069")
-		)
-		(instances
-			(project "FSS-2x4_array"
-				(path "/bdf6b099-fed4-4424-bc3b-730e53e995d9"
-					(reference "LED6")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R")
 		(at 382.27 203.2 0)
 		(mirror y)
@@ -9952,7 +10285,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "1 kΩ"
+		(property "Value" "330 kΩ"
 			(at 383.794 201.676 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10179,6 +10512,97 @@
 		)
 	)
 	(symbol
+		(lib_id "Sun-Sensor:VEMD5060X01")
+		(at 102.87 270.51 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d7791bdd-9584-40a3-926e-9680ca35f637")
+		(property "Reference" "U5"
+			(at 77.47 255.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Value" "VEMD5060X01"
+			(at 77.47 257.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Footprint" "SMD_VEMD5-5X4_VIS"
+			(at 102.87 270.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.vishay.com/doc?84278"
+			(at 102.87 270.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 102.87 270.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "5"
+			(uuid "ac58eae2-4d94-4fed-8ca0-124722c10512")
+		)
+		(pin "3"
+			(uuid "7e139530-992b-4bf2-991e-d74ae4ef89cf")
+		)
+		(pin "1"
+			(uuid "8e07f0ac-8e81-4288-ae80-598e88a6427d")
+		)
+		(pin "2"
+			(uuid "cda7efba-9f11-4d36-ace8-d584e088c93a")
+		)
+		(pin "4"
+			(uuid "2076056b-0f4c-4748-aa7e-e63a16736753")
+		)
+		(instances
+			(project "FSS-2x4_array"
+				(path "/bdf6b099-fed4-4424-bc3b-730e53e995d9"
+					(reference "U5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 321.31 245.11 0)
 		(mirror y)
@@ -10202,7 +10626,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "1 kΩ"
+		(property "Value" "330 kΩ"
 			(at 323.85 243.8401 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10263,7 +10687,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 110.49 289.56 0)
+		(at 93.98 347.98 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10274,7 +10698,7 @@
 		(fields_autoplaced yes)
 		(uuid "e34d2274-77d1-4de5-b7f4-240fafb0d277")
 		(property "Reference" "R17"
-			(at 113.03 288.2899 0)
+			(at 96.52 346.7099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10285,7 +10709,7 @@
 			)
 		)
 		(property "Value" "10 Ω"
-			(at 113.03 290.8299 0)
+			(at 96.52 349.2499 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10296,7 +10720,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
-			(at 108.712 289.56 90)
+			(at 92.202 347.98 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10307,7 +10731,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 110.49 289.56 0)
+			(at 93.98 347.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10318,7 +10742,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 110.49 289.56 0)
+			(at 93.98 347.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10424,7 +10848,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 129.54 288.29 0)
+		(at 113.03 346.71 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10435,7 +10859,7 @@
 		(fields_autoplaced yes)
 		(uuid "ec03c7bc-58e0-4a63-a1dd-cf99fc49c6f3")
 		(property "Reference" "#PWR06"
-			(at 129.54 294.64 0)
+			(at 113.03 353.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10446,7 +10870,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 129.54 293.37 0)
+			(at 113.03 351.79 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10456,7 +10880,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 129.54 288.29 0)
+			(at 113.03 346.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10467,7 +10891,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 129.54 288.29 0)
+			(at 113.03 346.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10478,7 +10902,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 129.54 288.29 0)
+			(at 113.03 346.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10574,88 +10998,6 @@
 			(project "FSS-2x4_array"
 				(path "/bdf6b099-fed4-4424-bc3b-730e53e995d9"
 					(reference "#PWR09")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "VEMD2074:VEMD2704")
-		(at 68.58 247.65 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "ef1f55f8-d49d-492d-b2a1-d785c39b1c53")
-		(property "Reference" "LED4"
-			(at 86.36 237.49 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Value" "VEMD2704"
-			(at 86.36 240.03 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Footprint" "VEMD2704_VIS"
-			(at 68.58 247.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.vishay.com/doc?80304"
-			(at 68.58 247.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 68.58 247.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ef019f25-4477-4d32-8041-ca7eaa7eff51")
-		)
-		(pin "2"
-			(uuid "c71fe965-68f3-4f4b-a793-f4311873b06a")
-		)
-		(instances
-			(project "FSS-2x4_array"
-				(path "/bdf6b099-fed4-4424-bc3b-730e53e995d9"
-					(reference "LED4")
 					(unit 1)
 				)
 			)
@@ -10768,7 +11110,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "33 nF"
+		(property "Value" "10 nF"
 			(at 294.64 138.4301 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11090,7 +11432,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "33 nF"
+		(property "Value" "10 nF"
 			(at 299.72 116.8399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11331,7 +11673,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "1 kΩ"
+		(property "Value" "330 kΩ"
 			(at 304.8 106.6801 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11385,88 +11727,6 @@
 			(project "FSS-2x4_array"
 				(path "/bdf6b099-fed4-4424-bc3b-730e53e995d9"
 					(reference "R2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "VEMD2074:VEMD2704")
-		(at 68.58 228.6 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "ffa1ba42-1215-4954-8dc7-e8da2f62e860")
-		(property "Reference" "LED3"
-			(at 86.36 218.44 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Value" "VEMD2704"
-			(at 86.36 220.98 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Footprint" "VEMD2704_VIS"
-			(at 68.58 228.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.vishay.com/doc?80304"
-			(at 68.58 228.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 68.58 228.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ef019f25-4477-4d32-8041-ca7eaa7eff52")
-		)
-		(pin "2"
-			(uuid "c71fe965-68f3-4f4b-a793-f4311873b06b")
-		)
-		(instances
-			(project "FSS-2x4_array"
-				(path "/bdf6b099-fed4-4424-bc3b-730e53e995d9"
-					(reference "LED3")
 					(unit 1)
 				)
 			)
